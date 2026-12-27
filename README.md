@@ -9,6 +9,7 @@ software architecture, simulation and development automation.
 ## Current projects
 
 - **[Dwarf C](https://github.com/jaakko-kuusisto/dwarfc-showcase)** — Experimental programming language and compiler targeting C17.
+- **[Dwarf C tools](https://github.com/jaakko-kuusisto/dwarf-tools)** — Ten experimental command-line utilities, published with source, Linux/Windows binaries and comparative benchmarks.
 - **[Dwarf Engine](https://github.com/jaakko-kuusisto/engine-showcase)** — Modular engine architecture, deterministic simulation
   and application development.
 - **[Development infrastructure](https://github.com/jaakko-kuusisto/infrastructure-showcase)** — Self-hosted Linux infrastructure,
